@@ -14,6 +14,15 @@ The [loopback-sdk-builder](http://npmjs.com/package/loopback-sdk-builder) provid
 Since [Angular 2](http://angular.io) is able to run in different environments, you will need to configure the [loopback-sdk-builder](http://npmjs.com/package/loopback-sdk-builder) according your environment and the following configuration options.
 
 ````text
+$ cd to/loopback/project
+$ ./node_modules/.bin/lb-sdk
+
+******************************************* LoopBack SDK Builder 2.0 *******************************************
+
+Generate Client SDK for your LoopBack Application.
+Usage:
+ ./node_modules/.bin/lb-sdk server/server path/to/sdk -d [ng4web | nativescript2] -i [enabled | disabled]
+
 Options:
   -l, --library  Client's library (angular2, react <todo>, ...)                          [default: "angular2"]
   -d, --driver   Platform specific drivers (ng4web, nativescript2, ng2universal <todo>)  [default: "ng4web"]

@@ -4,7 +4,7 @@ The [loopback-sdk-builder](http://npmjs.com/package/loopback-sdk-builder) should
 
 ````sh
 $ cd to/loopback/project
-$ npm install --save-dev loopback-sdk-builder@2.0.0-stable
+$ npm install --save-dev @mean-expert/loopback-sdk-builder
 ````
 
 ##SDK Builder CLI Tool

@@ -61,12 +61,6 @@ The Angular2 and NativeScript generators currently implement socket connectivity
 
 **This version of the SDK Builder works with LoopBack Component PubSub Version 1.0.17 or above.**
 
-#### Requirements
-The following package needs to be installed in your client application.
-
-- [nativescript-socket.io](npmjs.com/package/nativescript-socket.io) when using the NativeScript2 version
-- [socket.io-client](https://www.npmjs.com/package/socket.io-client) when using the Angular 2 for Web version
-
 To enable you will need to add the `--io enabled` or `-i enabled` flag.
 
 #### Angular 2 for Web 

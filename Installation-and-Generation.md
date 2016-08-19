@@ -20,7 +20,7 @@ Options:
   -i, --io       Enable PubSub functionality for loopback-component-pubsub               [default: "disabled"]
 ````
 
-##Generate Angular 2 SDK for Web
+##Generate Angular 2 SDK for Web and Progressive Apps
 
 The default options will create an Angular 2 SDK for Web.
 

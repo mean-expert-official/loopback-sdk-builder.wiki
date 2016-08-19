@@ -1,1 +1,1 @@
-Welcome to the loopback-sdk-builder wiki!
+Welcome to the amazing loopback-sdk-builder wiki!

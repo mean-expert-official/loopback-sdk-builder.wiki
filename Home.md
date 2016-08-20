@@ -16,7 +16,7 @@ I'm pretty sure that anyone coming from JavaScript to Angular 2 and TypeScript s
 
 *Oh geez!!! Now I need to spend more development time creating interfaces and all that TypeScript crap, instead of being coding cool amazing things as I'm used to using only JavaScript.*
 
-**Well, I feel you bro!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the option for you, because lets face it; JavaScript is full of bugs that are found during execution time... *In production maybe?*
+**Well, I feel you bro!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the option for you, because lets face it; JavaScript is full of bugs that are found during execution time... *In production...maybe?*
 
 TypeScript is the answer for that huge problem but the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is your solution for building the annoying part for this amazing language.
 

@@ -4,7 +4,7 @@ Welcome to the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk
 
 Here you will be able to find any information related to the sdk builder, from the very first steps like installing it and generating client SDKs to making an advanced use of it.
 
-The LoopBack SDK Builder and its documentation are both maintained by [@johncasarrubias](http://twitter.com/johncasarrubias).
+The LoopBack SDK Builder and its documentation are both maintained by [@johncasarrubias](http://twitter.com/johncasarrubias). You can follow for news, updates and tutorials.
 
 ##Current Scope
 

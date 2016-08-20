@@ -16,7 +16,7 @@ I'm pretty sure that anyone coming from JavaScript to Angular 2 and TypeScript s
 
 *Oh geez!!! Now I need to spend more development time creating interfaces and all that TypeScript crap, instead of being coding cool amazing things as I'm used to using only JavaScript.*
 
-**Well, I feel you bro!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the option for you, because lets face it; JavaScript is full of bugs that are found during execution time, *at production maybe?* TypeScript is your solution for that problem, but the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is your solution for building the annoying part of this amazing language.
+**Well, I feel you bro!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the option for you, because lets face it; JavaScript is full of bugs that are found during execution time, *at production maybe?* TypeScript is your solution for that huge problem but the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is your solution for building the annoying part of this amazing language.
 
 *Hey wait, but... That is all?* Of course not my friend!!! That's only the beginning, now that you can forget about wasting time replicating all your models in your client application, there are a bunch of features that you can take advantage of.
 

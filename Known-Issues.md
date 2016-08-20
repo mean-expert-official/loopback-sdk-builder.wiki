@@ -1,3 +1,5 @@
+![LoopBack SDK Builder](https://storage.googleapis.com/mean-expert-images/sdk-builder.jpg)
+
 This section will list known issues that are not possible to solve in the immediate.
 
 ####1.- Real-time Applications Support for IOS in NativeScript

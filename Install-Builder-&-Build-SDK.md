@@ -1,3 +1,5 @@
+![LoopBack SDK Builder](https://storage.googleapis.com/mean-expert-images/sdk-builder.jpg)
+
 ##Installation
 
 The [loopback-sdk-builder](http://npmjs.com/package/loopback-sdk-builder) should be installed using NPM as follows:

@@ -10,6 +10,34 @@ The LoopBack SDK Builder and its documentation are both maintained by [@johncasa
 
 *Follow if you are interested in new modules, updates and tutorials about apis, web, mobile, IoT and more.*
 
+##Why LoopBack SDK Builder
+
+I'm pretty sure that anyone coming from JavaScript to Angular 2 and TypeScript should think at least for one moment something like:
+
+*Oh geez!!! Now I need to spend more development time creating interfaces and all that TypeScript crap, instead of being coding cool amazing things as I'm used to using only JavaScript.*
+
+**Well, I feel you bro!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the option for you, because lets face it; JavaScript is full of bugs that are found during execution time, *at production maybe?* TypeScript is your solution for that problem, but the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is your solution for building the annoying part of this amazing language.
+
+*Hey wait, but... That is all?* Of course not dude!!! That's only the beginning, now that you can forget about wasting time replicating all your models in your client application, there are a bunch of features that you can take advantage of.
+
+##Features
+
+- Support for Angular 2 (Final API w/ NgModules & Backwards compatibility < RC5).
+- Support for TypeScript (Fully Typed).
+- Built in Interfaces and Models.
+- Extendable Models for custom logic.
+- Enables Support for Real-Time Applications [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
+- Built in LoopBack Authentication.
+- Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
+- Built in API Servics.
+- Built in Platform Specific Drivers (Angular2 for web, NativeScript2, ~~Angular Universal~~).
+- Built in CLI Tool for builder.
+- Built in Logger Service.
+- Blacklist mechanism to select which models or methods generate.
+- Ability to point models to different url domains (not global baseUrl)
+- IO Heartbeating to avoid disconnections.
+- Small foot print 100k per generated SDK (Will increase depending on number of models).
+
 ##Current Scope
 
 The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-builder) is currently able to build advanced *Software Development Kits* fully compatibility with [Angular 2](http://angular.io) in its [TypeScript](http://typescriptlang.org) version and able to run in multiple environments like in web, progressive or native mobile applications using either The [Angular CLI](https://cli.angular.io/), [Angular Mobile Toolkit](https://mobile.angular.io/), [Ionic 2](http://ionic.io) or [NativeScript 2](http://nativescript.org).
@@ -18,21 +46,10 @@ The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-build
 
 Support for other JavaScript frameworks like [ReactJS](https://facebook.github.io/react/) may be implemented after the builder is 100% compatible with any of the [Angular 2](http://angular.io) possible environments, including [Angular Universal](http://universal.angular.io) & [Angular IoT](https://github.com/urish/angular2-iot).
 
-##Features
+# Donations
+If you feel this project is super awesome and you want to support and make it grow and live longer; you are always free to donate any amount you wish.
 
-- Compatible with Angular 2 RC >= 5 and NgModules.
-- Backward compatibility with Angular 2 RC < 5.
-- Built in LoopBack Authentication.
-- Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
-- Built in Interfaces and Models.
-- Built in API Calls.
-- Built in PubSub support for the [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub).
-- Built in Platform Specific Drivers (Angular2 for web, NativeScript2, ~~Angular Universal~~).
-- Built in CLI Tool for builder.
-- Built in Logger Service.
-- Ability to select which models or methods to generate.
-- Ability to point models to different url domains (not global baseUrl)
-- IO Heartbeating to avoid disconnections.
-- Fully Typed (TypeScript).
-- Extendable Models for custom logic.
-- Small foot print 100k per generated SDK (Will increase depending on number of models).
+**Of course this project will always remain open source and free of charge according the MTI License.**
+
+
+[![DONATIONS](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZPQVKZJTUJ3KW)

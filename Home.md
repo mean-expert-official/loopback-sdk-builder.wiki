@@ -6,14 +6,15 @@ Here you will be able to find any information related to the sdk builder, from t
 
 The LoopBack SDK Builder and its documentation are both maintained by [@johncasarrubias](http://twitter.com/johncasarrubias).
 
-*Follow if you are interested in new modules, updates and tutorials.*
+*Follow if you are interested in new modules, updates and tutorials about apis, web, mobile, IoT and more.*
 
 ##Current Scope
 
-The [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is currently able to build advanced *Software Development Kits* fully compatibility with [Angular 2](http://angular.io) in it's [TypeScript](http://typescriptlang.org) Version and able to run in multiple environments; like in web or mobile native applications through [NativeScript 2](http://nativescript.org).
+The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-builder) is currently able to build advanced *Software Development Kits* fully compatibility with [Angular 2](http://angular.io) in its [TypeScript](http://typescriptlang.org) version and able to run in multiple environments like in web, progressive or native mobile applications using either The [Angular CLI](https://cli.angular.io/), [Angular Mobile Toolkit](https://mobile.angular.io/), [Ionic 2](http://ionic.io) or [NativeScript 2](http://nativescript.org).
 
-[Angular Universal](http://universal.angular.io) compatibility is under development and its planned to be supported by the sdk builder in version **2.1.0**.
+[Angular Universal](http://universal.angular.io) compatibility is under development and it's planned to be supported by the sdk builder in version **2.1.0**.
 
+Support for other JavaScript frameworks like [ReactJS](https://facebook.github.io/react/) may be implemented after the builder is 100% compatible with any of the [Angular 2](http://angular.io) possible environments, including [Angular Universal](http://universal.angular.io) & [Angular IoT](https://github.com/urish/angular2-iot).
 
 ##Features
 

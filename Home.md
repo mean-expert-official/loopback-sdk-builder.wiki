@@ -2,7 +2,7 @@
 
 ##LoopBack SDK Builder 2.0 Wiki
 
-Welcome to the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) Wiki!!!
+Welcome to the [@mean-expert/loopback-sdk-builder](https://www.npmjs.com/package/@mean-expert/loopback-sdk-builder) Wiki!!!
 
 Here you will be able to find any information related to the sdk builder, from the very first steps like installing it and generating client SDKs to making an advanced use of it.
 
@@ -16,11 +16,11 @@ I'm pretty sure that anyone coming from JavaScript to Angular 2 and TypeScript s
 
 *Oh geez!!! Now I need to spend more development time creating interfaces and all that TypeScript crap, instead of being coding cool amazing things as I'm used to using only JavaScript.*
 
-**Well, I feel you!!!** And that is why the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the right option, because lets face it; JavaScript is full of bugs that are found during execution time.
+**Well, I feel you!!!** And that is why the [@mean-expert/loopback-sdk-builder](https://www.npmjs.com/package/@mean-expert/loopback-sdk-builder) is the right option, because lets face it; JavaScript is full of bugs that are found during execution time.
 
 *Maybe in production?*
 
-TypeScript is the answer for that huge problem but the [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) is the solution for building the annoying part of TypeScript that lets you focus in what really matters.
+TypeScript is the answer for that huge problem but the [@mean-expert/loopback-sdk-builder](https://www.npmjs.com/package/@mean-expert/loopback-sdk-builder) is the solution for building the annoying part of TypeScript that lets you focus in what really matters.
 
 *Hey wait, but... That is all?* Of course not!!! That's only the very beginning, now that you can forget about wasting time replicating all your models in your client application, there are a bunch of features that you can take advantage of.
 

@@ -50,10 +50,3 @@ The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-build
 
 Support for other JavaScript frameworks like [ReactJS](https://facebook.github.io/react/) may be implemented after the builder is 100% compatible with any of the [Angular 2](http://angular.io) possible environments, including [Angular Universal](http://universal.angular.io) & [Angular IoT](https://github.com/urish/angular2-iot).
 
-##Donations
-If you feel this project is super awesome and you want to support and make it grow and live longer; you are always free to donate any amount you wish.
-
-**Of course this project will always remain open source and free of charge according the MTI License.**
-
-
-[![DONATIONS](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZPQVKZJTUJ3KW)

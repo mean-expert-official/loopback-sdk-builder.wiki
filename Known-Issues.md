@@ -7,3 +7,11 @@ The [loopback-sdk-builder](https://www.npmjs.com/package/loopback-sdk-builder) c
 
 More info about this issue [here](https://github.com/mean-expert-official/loopback-sdk-builder/issues/31)
 
+####1.- Deep Barrels won't load when using WebPack
+When running Angular 2 in WebPack you may find issues due deeply nested barrels, this issue is not present when using SystemJS. If you face that issue you may not be able to load everything from './shared'.
+
+Example
+````js
+import { Account, Room } from './shared/sdk/models' // instead of from './shared'
+import { AccountApi, RoomApi } from './shared/sdk/services' // instead of from './shared'
+````

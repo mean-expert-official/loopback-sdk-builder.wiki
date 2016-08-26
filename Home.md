@@ -32,6 +32,7 @@ TypeScript is the answer for that huge problem but the [@mean-expert/loopback-sd
 - Built in Interfaces and Models.
 - Extendable Models for custom logic.
 - Enables Support for Real-Time Applications [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
+- Support for ChangeStream events using EventSource
 - Built in LoopBack Authentication.
 - Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
 - Built in API Servics.

@@ -31,7 +31,8 @@ TypeScript is the answer for that huge problem but the [@mean-expert/loopback-sd
 - Support for TypeScript (Fully Typed).
 - Built in Interfaces and Models.
 - Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).
-- Enables Publish Subscribe (PubSub) Support for Real-Time Applications [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
+- Enables Publish Subscribe (PubSub) Support for Real-Time Applications
+[loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
 - Enables Server Sent Events (SSE) for Real-Time Applications
 - Built in LoopBack Authentication.
 - Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)

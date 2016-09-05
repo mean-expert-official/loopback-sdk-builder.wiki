@@ -30,7 +30,7 @@ TypeScript is the answer for that huge problem but the [@mean-expert/loopback-sd
 - Support for Angular 2 (Final API w/ NgModules & Backwards compatibility < RC5).
 - Support for TypeScript (Fully Typed).
 - Built in Interfaces and Models.
-- Extendable Models for custom logic.
+- Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).
 - Enables Publish Subscribe (PubSub) Support for Real-Time Applications [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
 - Enables Server Sent Events (SSE) for Real-Time Applications
 - Built in LoopBack Authentication.

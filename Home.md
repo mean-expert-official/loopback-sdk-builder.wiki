@@ -34,7 +34,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 - Enables Publish Subscribe (PubSub) Support for Real-Time Applications
 [loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
 - Enables Server Sent Events (SSE) for Real-Time Applications
-- [NEW] [FireLoop Implementation](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/8.-(NEW)-FireLoop-API)
+- **NEW** [FireLoop Implementation](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/8.-(NEW)-FireLoop-API)
 - Built in LoopBack Authentication.
 - Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
 - Built in API Servics.

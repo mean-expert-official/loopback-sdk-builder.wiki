@@ -5,7 +5,7 @@ Copyright (c) 2016 MEAN Expert - Jonathan Casarrubias <@johncasarrubias>
 
 All Rights Reserved
  
-MEAN Expert name and logo, LoopBack SDK Builder name and Logo, SDK Builder Mascot and The FireLoop.io name and Logo are protected by copyright and distributed under licenses restricting copying, distribution and decompilation.
+MEAN Expert, LoopBack SDK Builder, SDK Builder Mascot and The FireLoop.io name and Logos are protected by copyright and distributed under licenses restricting copying, distribution and decompilation.
 
 #Software MTI License
 Copyright (c) 2016 MEAN Expert - Jonathan Casarrubias <@johncasarrubias>

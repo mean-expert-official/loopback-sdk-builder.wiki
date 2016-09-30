@@ -32,7 +32,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 - Built in Interfaces and Models.
 - Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).
 - Enables Publish Subscribe (PubSub) Support for Real-Time Applications
-[loopback-component-pubsub](https://www.npmjs.com/package/loopback-component-pubsub)
+[loopback-component-realtime](https://www.npmjs.com/package/@mean-expert/loopback-component-realtime)
 - Enables Server Sent Events (SSE) for Real-Time Applications
 - **NEW!!!** [FireLoop Implementation](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/8.-(NEW)-FireLoop-API)
 - **NEW!!!** [Real-Time IO Module](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/9.-(NEW)-IO-Module)

@@ -1,6 +1,6 @@
 ![LoopBack SDK Builder](https://storage.googleapis.com/mean-expert-images/sdk-builder.jpg)
 
-##LoopBack SDK Builder 2.0 Wiki
+##LoopBack SDK Builder 2.1 Wiki
 
 Welcome to the [@mean-expert/loopback-sdk-builder](https://www.npmjs.com/package/@mean-expert/loopback-sdk-builder) Wiki!!!
 

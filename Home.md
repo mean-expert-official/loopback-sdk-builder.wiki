@@ -39,7 +39,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 - Built in LoopBack Authentication.
 - Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
 - Built in API Servics.
-- Built in Platform Specific Drivers (Angular2 for Web & Progressive Apps, NativeScript2, [~~Angular Universal~~](https://github.com/mean-expert-official/loopback-sdk-builder/issues/36)).
+- Built in Platform Specific Drivers (Angular2 for Web & Progressive Apps, NativeScript2, Angular Universal).
 - Built in CLI Tool for builder.
 - Built in Logger Service.
 - Blacklist mechanism to select which models or methods generate.

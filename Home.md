@@ -51,7 +51,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 
 The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-builder) is currently able to build advanced *Software Development Kits* fully compatibility with [Angular 2] in its [TypeScript] version and able to run in multiple environments like in web, progressive or native mobile applications using either The [Angular CLI](https://cli.angular.io/), [Angular Mobile Toolkit](https://mobile.angular.io/), [Ionic 2](http://ionic.io), [NativeScript 2](http://nativescript.org) and [Angular Universal](http://universal.angular.io).
 
-Support for other JavaScript frameworks like [ReactJS](https://facebook.github.io/react/) may be implemented after the builder is 100% compatible with any of the [Angular 2](http://angular.io) possible environments, including [Angular Universal](http://universal.angular.io) & [Angular IoT](https://github.com/urish/angular2-iot).
+Support for other JavaScript frameworks like [ReactJS](https://facebook.github.io/react/) may be implemented after the builder is 100% compatible with any of the [Angular 2](http://angular.io) possible environments, [Angular IoT](https://github.com/urish/angular2-iot).
 
 
 [Angular 2]: http://angular.io

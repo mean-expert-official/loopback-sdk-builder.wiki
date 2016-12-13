@@ -27,7 +27,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 
 ##Features
 
-- Support for Angular 2 (Final API w/ NgModules & Backwards compatibility < RC5).
+- Support for Angular 2
 - Support for TypeScript (Fully Typed).
 - Built in Interfaces and Models.
 - Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).

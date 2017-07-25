@@ -1,6 +1,6 @@
 ![LoopBack SDK Builder](https://storage.googleapis.com/mean-expert-images/sdk-builder.jpg)
 
-##LoopBack SDK Builder 2.1 Wiki
+## LoopBack SDK Builder 2.1 Wiki
 
 Welcome to the [@mean-expert/loopback-sdk-builder](https://www.npmjs.com/package/@mean-expert/loopback-sdk-builder) Wiki!!!
 
@@ -10,7 +10,7 @@ The LoopBack SDK Builder and its documentation are both maintained by [@johncasa
 
 *Follow if you are interested in new modules, updates and tutorials about apis, web, mobile, IoT and more.*
 
-##Why LoopBack SDK Builder
+## Why LoopBack SDK Builder
 
 I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScript] should think at least for one moment something like:
 
@@ -25,7 +25,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 
 *Hey wait, but... That is all?* Of course not!!! That's only the very beginning, now that you can forget about wasting time replicating all your models in your client application, there are a bunch of features that you can take advantage of.
 
-##Features
+## Features
 
 - Support for Angular 2
 - Support for TypeScript (Fully Typed).
@@ -47,7 +47,7 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 - IO Heartbeating to avoid disconnections.
 - Small foot print 100k per generated SDK (Will increase depending on number of models).
 
-##Current Scope
+## Current Scope
 
 The [LoopBack SDK Builder v2.0](https://www.npmjs.com/package/loopback-sdk-builder) is currently able to build advanced *Software Development Kits* fully compatibility with [Angular 2] in its [TypeScript] version and able to run in multiple environments like in web, progressive or native mobile applications using either The [Angular CLI](https://cli.angular.io/), [Angular Mobile Toolkit](https://mobile.angular.io/), [Ionic 2](http://ionic.io), [NativeScript 2](http://nativescript.org) and [Angular Universal](http://universal.angular.io).
 

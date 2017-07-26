@@ -1,6 +1,6 @@
 ![LoopBack SDK Builder](https://storage.googleapis.com/mean-expert-images/sdk-builder.jpg)
 
-##Donations
+## Donations
 If you feel this project is super awesome and you want to support and make it grow and live longer; you are always free to donate any amount you wish.
 
 **Of course this project will always remain open source and free of charge according the MTI License.**

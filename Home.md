@@ -27,16 +27,17 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 
 ## Features
 
-- Support for Angular and ReactJS
+- Support for Angular.
+- **NEW!!!** Support for ReactJS.
+- **NEW!!!** Support for NGRX.
 - Support for TypeScript (Fully Typed).
-- Support for NGRX
 - Built in Interfaces and Models.
 - Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).
 - Enables Publish Subscribe (PubSub) Support for Real-Time Applications
 [loopback-component-realtime](https://www.npmjs.com/package/@mean-expert/loopback-component-realtime)
 - Enables Server Sent Events (SSE) for Real-Time Applications
-- **NEW!!!** [FireLoop Implementation](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/8.-(NEW)-FireLoop-API)
-- **NEW!!!** [Real-Time IO Module](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/9.-(NEW)-IO-Module)
+-[FireLoop Implementation](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/8.-(NEW)-FireLoop-API)
+- [Real-Time IO Module](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/9.-(NEW)-IO-Module)
 - Built in LoopBack Authentication.
 - Built in Support for LoopBack Query Language [Querying Data](https://docs.strongloop.com/display/public/LB/Querying+data)
 - Built in API Servics.

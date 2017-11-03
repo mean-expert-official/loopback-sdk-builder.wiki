@@ -27,8 +27,9 @@ I'm pretty sure that anyone coming from JavaScript to [Angular 2] and [TypeScrip
 
 ## Features
 
-- Support for Angular 2
+- Support for Angular and ReactJS
 - Support for TypeScript (Fully Typed).
+- Support for NGRX
 - Built in Interfaces and Models.
 - Extendable Models for [custom logic](https://github.com/mean-expert-official/loopback-sdk-builder/wiki/6.-Extending-Client-Models).
 - Enables Publish Subscribe (PubSub) Support for Real-Time Applications
